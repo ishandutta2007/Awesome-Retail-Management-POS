@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <!-- Gradient backgrounds -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117"/>
+      <stop offset="50%" style="stop-color:#161b22"/>
+      <stop offset="100%" style="stop-color:#0d1117"/>
+    </linearGradient>
+    
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff"/>
+      <stop offset="50%" style="stop-color:#a371f7"/>
+      <stop offset="100%" style="stop-color:#f78166"/>
+    </linearGradient>
+    
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#8b949e"/>
+      <stop offset="100%" style="stop-color:#6e7681"/>
+    </linearGradient>
+    
+    <!-- Animated gradient for flowing effect -->
+    <linearGradient id="flowGradient" x1="0%" y1="0%" x2="100%" y2="0%" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.3"/>
+      <stop offset="50%" style="stop-color:#a371f7;stop-opacity:0.5"/>
+      <stop offset="100%" style="stop-color:#f78166;stop-opacity:0.3"/>
+      <animate attributeName="x1" values="0;1200;0" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1200;2400;1200" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    
+    <!-- Radial gradient for glow effects -->
+    <radialGradient id="glow1" cx="200" cy="150" r="200" fx="200" fy="150">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.15"/>
+      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:0"/>
+      <animate attributeName="cx" values="200;400;200" dur="10s" repeatCount="indefinite"/>
+    </radialGradient>
+    
+    <radialGradient id="glow2" cx="800" cy="150" r="250" fx="800" fy="150">
+      <stop offset="0%" style="stop-color:#a371f7;stop-opacity:0.15"/>
+      <stop offset="100%" style="stop-color:#a371f7;stop-opacity:0"/>
+      <animate attributeName="cx" values="800;600;800" dur="12s" repeatCount="indefinite"/>
+    </radialGradient>
+    
+    <radialGradient id="glow3" cx="1000" cy="100" r="200" fx="1000" fy="100">
+      <stop offset="0%" style="stop-color:#f78166;stop-opacity:0.15"/>
+      <stop offset="100%" style="stop-color:#f78166;stop-opacity:0"/>
+      <animate attributeName="cy" values="100;200;100" dur="15s" repeatCount="indefinite"/>
+    </radialGradient>
+    
+    <!-- Particle animation -->
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="1" result="blur"/>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bgGradient)"/>
+  
+  <!-- Animated glow orbs in background -->
+  <circle cx="200" cy="150" r="200" fill="url(#glow1)"/>
+  <circle cx="800" cy="150" r="250" fill="url(#glow2)"/>
+  <circle cx="1000" cy="100" r="200" fill="url(#glow3)"/>
+  
+  <!-- Flowing gradient line across middle -->
+  <rect x="0" y="140" width="1200" height="20" fill="url(#flowGradient)" opacity="0.4"/>
+  
+  <!-- Floating animated particles/circles -->
+  <g opacity="0.15" filter="url(#blur)">
+    <circle cx="100" cy="50" r="3" fill="#58a6ff">
+      <animate attributeName="cy" values="50;30;50" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="100;120;100" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3;5;3" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="300" cy="80" r="2" fill="#a371f7">
+      <animate attributeName="cy" values="80;60;80" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="300;320;300" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2;4;2" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="500" cy="40" r="4" fill="#f78166">
+      <animate attributeName="cy" values="40;20;40" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="500;530;500" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="4;6;4" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="700" cy="250" r="3" fill="#58a6ff">
+      <animate attributeName="cy" values="250;270;250" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="700;680;700" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3;5;3" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="900" cy="220" r="2" fill="#a371f7">
+      <animate attributeName="cy" values="220;240;220" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="900;930;900" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2;4;2" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1100" cy="180" r="3" fill="#f78166">
+      <animate attributeName="cy" values="180;160;180" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="1100;1080;1100" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3;5;3" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="150" cy="270" r="2" fill="#58a6ff">
+      <animate attributeName="cy" values="270;290;270" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="150;130;150" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2;4;2" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="400" cy="260" r="3" fill="#a371f7">
+      <animate attributeName="cy" values="260;280;260" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="400;430;400" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3;5;3" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="600" cy="30" r="2" fill="#f78166">
+      <animate attributeName="cy" values="30;10;30" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="600;580;600" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2;4;2" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="850" cy="50" r="3" fill="#58a6ff">
+      <animate attributeName="cy" values="50;30;50" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="850;880;850" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3;5;3" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1050" cy="270" r="2" fill="#a371f7">
+      <animate attributeName="cy" values="270;290;270" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="1050;1020;1050" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2;4;2" dur="3s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- Animated geometric shapes (subtle) -->
+  <g opacity="0.08" stroke-width="1" fill="none">
+    <rect x="150" y="100" width="80" height="80" stroke="#58a6ff" rx="8">
+      <animateTransform attributeName="transform" type="rotate" values="0 190 140; 360 190 140" dur="20s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="550" y="60" width="60" height="60" stroke="#a371f7" rx="6">
+      <animateTransform attributeName="transform" type="rotate" values="0 580 90; -360 580 90" dur="15s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="950" y="160" width="100" height="100" stroke="#f78166" rx="10">
+      <animateTransform attributeName="transform" type="rotate" values="0 1000 210; 360 1000 210" dur="25s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  
+  <!-- Grid pattern overlay (subtle) -->
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#30363d" stroke-width="0.5" opacity="0.3"/>
+  </pattern>
+  <rect width="1200" height="300" fill="url(#grid)" pointer-events="none"/>
+  
+  <!-- Title - FOREGROUND -->
+  <text x="600" y="115" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="52" font-weight="800" fill="url(#titleGradient)" letter-spacing="-1.5px" paint-order="stroke fill" stroke="none" style="filter: drop-shadow(0 4px 8px rgba(0,0,0,0.3))">
+    Awesome Retail Management &amp; POS
+  </text>
+  
+  <!-- Subtitle - FOREGROUND -->
+  <text x="600" y="170" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="400" fill="url(#subtitleGradient)" letter-spacing="0.5px">
+    Curated SaaS Platforms &amp; Open-Source Projects for Retail, Hospitality &amp; Omnichannel Commerce
+  </text>
+  
+  <!-- Animated divider line -->
+  <g transform="translate(400, 185)">
+    <line x1="0" y1="0" x2="400" y2="0" stroke="url(#titleGradient)" stroke-width="2" stroke-linecap="round" opacity="0.6">
+      <animate attributeName="x2" values="0;400;0" dur="4s" repeatCount="indefinite"/>
+    </line>
+  </g>
+  
+  <!-- Bottom tech tags - FOREGROUND -->
+  <g font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#6e7681">
+    <text x="380" y="230" text-anchor="middle" opacity="0.7">SaaS Platforms</text>
+    <text x="480" y="230" text-anchor="middle" opacity="0.7">•</text>
+    <text x="530" y="230" text-anchor="middle" opacity="0.7">Open Source</text>
+    <text x="615" y="230" text-anchor="middle" opacity="0.7">•</text>
+    <text x="665" y="230" text-anchor="middle" opacity="0.7">Omnichannel</text>
+    <text x="745" y="230" text-anchor="middle" opacity="0.7">•</text>
+    <text x="795" y="230" text-anchor="middle" opacity="0.7">Hospitality POS</text>
+    <text x="895" y="230" text-anchor="middle" opacity="0.7">•</text>
+    <text x="945" y="230" text-anchor="middle" opacity="0.7">Inventory</text>
+    <text x="1015" y="230" text-anchor="middle" opacity="0.7">•</text>
+    <text x="1065" y="230" text-anchor="middle" opacity="0.7">Payments</text>
+  </g>
+  
+  <!-- Animated pulse indicator -->
+  <circle cx="600" cy="260" r="4" fill="#58a6ff" opacity="0.8">
+    <animate attributeName="r" values="4;8;4" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.8;0.2;0.8" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="600" y="278" text-anchor="middle" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#484f58" opacity="0.6">
+    Updated December 2026 • Contributions Welcome
+  </text>
+</svg>
