@@ -37,7 +37,7 @@ The **global retail management & POS market** is estimated at **$150–200B** (2
 
 ## Open-Source GitHub Projects
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | **[odoo/odoo](https://github.com/odoo/odoo)** | [![Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) **56,451** | Flagship open-source web-based POS working offline/online on any tablet or terminal, seamlessly integrated with Odoo Inventory, Accounting, Loyalty, E-Commerce, and Restaurant floor/KDS views. |
 | **[juspay/hyperswitch](https://github.com/juspay/hyperswitch)** | [![Stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers) **46,601** | Open-source payment switch written in Rust enabling retail platforms to route card, UPI, and digital wallet transactions across multiple payment gateways with failover. |
@@ -63,7 +63,7 @@ The **global retail management & POS market** is estimated at **$150–200B** (2
 | **[floreantpos/floreantpos](https://github.com/floreantpos/floreantpos)** | [![Stars](https://img.shields.io/github/stars/floreantpos/floreantpos?style=social&color=white)](https://github.com/floreantpos/floreantpos/stargazers) **20** | Mature open-source restaurant and bar Point-of-Sale system built in Java featuring kitchen ticket printing, split checks, table management, and tip tracking. |
 | **[chromispos/ChromisPOS](https://github.com/chromispos/ChromisPOS)** | [![Stars](https://img.shields.io/github/stars/chromispos/ChromisPOS?style=social&color=white)](https://github.com/chromispos/ChromisPOS/stargazers) **23** | Popular open-source retail and hospitality Point-of-Sale system offering multi-terminal sync, stock control, promotions, customer accounts, and thermal printer support. |
 
-> **Note**: Star counts fetched December 2024. Some repos listed in original README returned 404 (unicenta/unicentaopos, micwallace/wallacepos, sambaPOS/SambaPOS) and are omitted.
+> **Note**: Stars_Counts fetched December 2024. Some repos listed in original README returned 404 (unicenta/unicentaopos, micwallace/wallacepos, sambaPOS/SambaPOS) and are omitted.
 
 ---
 
